@@ -461,6 +461,16 @@ export default function OdinBotReviewPage() {
               .
             </P>
             <P>
+              <strong className="text-slate-900">Frontrun</strong> takes yet another angle: it is a
+              browser extension that overlays those same terminals with wallet labels and X profile
+              intelligence, and routes trades through its own panel at a 1% fee with 90% cashback.
+              Worth a look if your costs, rather than automation, are the pain point. Our review:{" "}
+              <Link href="/tools/frontrun-review" className="font-bold text-indigo-700 underline hover:text-indigo-900">
+                Frontrun
+              </Link>
+              .
+            </P>
+            <P>
               <strong className="text-slate-900">Telegram sniper bots</strong> like BonkBot or Photon
               offer faster onboarding through chat commands and smaller feature sets. They suit traders
               who want speed without a dashboard learning curve, at the cost of OdinBot's auto-sell
