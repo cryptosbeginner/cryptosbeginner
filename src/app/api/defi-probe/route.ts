@@ -6,13 +6,11 @@ const TOKEN = "6567c6822d867b74";
 const BASE = "https://api.simpleswap.io";
 
 const PATHS: string[] = [
-  "/v3/pairs",
-  "/v3/pairs/pepe/eth",
-  "/v3/currencies/pepe/eth",
-  "/v3/ranges?fixed=false&tickerFrom=pepe&tickerTo=usdt&networkFrom=eth&networkTo=eth",
-  "/v3/estimates?fixed=false&tickerFrom=pepe&tickerTo=usdt&networkFrom=eth&networkTo=eth&amount=1000000",
-  "/v3/estimates?fixed=false&tickerFrom=eth&tickerTo=usdt&networkFrom=eth&networkTo=eth&amount=0.2",
-  "/v3/pairs/usdt/eth",
+  "/v3/pairs?fixed=false",
+  "/v3/pairs?fixed=true",
+  "/v3/pairs/eth/eth?fixed=true",
+  "/v3/estimates?fixed=true&tickerFrom=eth&tickerTo=usdt&networkFrom=eth&networkTo=eth&amount=0.2",
+  "/v3/ranges?fixed=true&tickerFrom=eth&tickerTo=usdt&networkFrom=eth&networkTo=eth",
 ];
 
 async function probe(path: string, apiKey: string) {
