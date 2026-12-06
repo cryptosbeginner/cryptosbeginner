@@ -1,39 +1,39 @@
-// TEMPORARY discovery probe for the SimpleSwap DeFi API (no public docs).
-// Read-only GETs with the DeFi key; reports status + truncated body only.
-// Guarded by a one-time token. DELETE after discovery is complete.
+// TEMPORARY discovery probe round 2 for the SimpleSwap DeFi API.
+// Read-only GETs only. DELETE after discovery is complete.
 import { NextRequest } from "next/server";
 
-const BASE = "https://api.simpleswap.io";
 const TOKEN = "6567c6822d867b74";
 
-const CANDIDATES: string[] = [
-  "/defi/currencies",
-  "/defi/networks",
-  "/defi/chains",
-  "/defi/tokens",
-  "/defi/v1/currencies",
-  "/defi/v1/networks",
-  "/defi/v1/tokens",
-  "/v1/defi/currencies",
-  "/defi",
-  "/defi/v1",
-  "/defi/quote?chainId=1",
-  "/defi/1/quote",
-  "/defi/swap/quote",
-  "/v3/defi/currencies",
-  "/v3/currencies", // control: does the DeFi key authenticate on the classic API?
+const TARGETS: string[] = [
+  // Other path shapes on the API host
+  "https://api.simpleswap.io/api/defi/currencies",
+  "https://api.simpleswap.io/defi-api/currencies",
+  "https://api.simpleswap.io/dex/currencies",
+  "https://api.simpleswap.io/defi/pairs",
+  "https://api.simpleswap.io/defi/exchanges",
+  // Main site backend
+  "https://simpleswap.io/api/defi/currencies",
+  "https://simpleswap.io/api/defi/networks",
+  // Possible dedicated hosts
+  "https://defi.simpleswap.io/",
+  "https://defi.simpleswap.io/currencies",
+  "https://api.defi.simpleswap.io/currencies",
+  // v3 behaviour with the DeFi key: same-network pair universe
+  "https://api.simpleswap.io/v3/pairs/eth/eth",
+  "https://api.simpleswap.io/v3/estimates?fixed=false&tickerFrom=eth&tickerTo=usdt&networkFrom=eth&networkTo=eth&amount=0.2&reverse=false",
+  "https://api.simpleswap.io/v3/ranges?fixed=false&tickerFrom=eth&tickerTo=usdt&networkFrom=eth&networkTo=eth",
 ];
 
-async function probe(path: string, apiKey: string) {
+async function probe(url: string, apiKey: string) {
   try {
-    const res = await fetch(`${BASE}${path}`, {
+    const res = await fetch(url, {
       headers: { Accept: "application/json", "x-api-key": apiKey },
       signal: AbortSignal.timeout(12000),
     });
     const text = await res.text();
-    return { path, status: res.status, body: text.slice(0, 240) };
+    return { url, status: res.status, body: text.slice(0, 260) };
   } catch (err) {
-    return { path, status: 0, body: err instanceof Error ? err.message : "fetch failed" };
+    return { url, status: 0, body: err instanceof Error ? err.message : "fetch failed" };
   }
 }
 
@@ -46,8 +46,8 @@ export async function GET(req: NextRequest) {
     return Response.json({ error: "SIMPLESWAP_DEFI_API_KEY is not configured" }, { status: 503 });
   }
   const results = [];
-  for (const path of CANDIDATES) {
-    results.push(await probe(path, apiKey));
+  for (const url of TARGETS) {
+    results.push(await probe(url, apiKey));
   }
   return Response.json({ probedAt: new Date().toISOString(), results });
 }
