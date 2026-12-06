@@ -28,6 +28,10 @@ const nextConfig: NextConfig = {
     ];
   },
   images: {
+    // Hobby plan image optimization transformations are capped at 5,000 per
+    // cycle and were exhausted in December 2026, which paused the account.
+    // Serve images as-is from the CDN instead of transforming them.
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",
