@@ -672,6 +672,13 @@ export default function NorwayPage() {
             >
               Norway crypto licensing guide
             </Link>
+
+            <Link
+              href="/regions/europe/crypto-license"
+              className="mt-4 ml-3 inline-flex rounded-lg border border-slate-400 px-5 py-3 text-sm font-bold text-slate-900 hover:bg-white/40"
+            >
+              Compare crypto licenses across Europe
+            </Link>
           </div>
         </section>
 

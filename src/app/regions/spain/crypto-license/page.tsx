@@ -4,7 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 const SITE_URL = "https://www.cryptosbeginner.com";
-const UPDATED = "2026-11-26";
+const UPDATED = "2026-12-07";
 
 export const metadata: Metadata = {
   title:
@@ -113,6 +113,8 @@ const authorisedCasps = [
   "Basque Pay S.L. (Fazil Crypto), 31 July 2026, reception and transmission of orders only",
   "Fintech Payments PSC S.L. (Cryptopocket), 31 July 2026",
   "Prakma Markets S.L. (GoIn Crypto), 9 October 2026",
+  "Venga Europe S.L. (Venga), 20 November 2026",
+  "Bit Base S.L. (Bitbase), 27 November 2026",
 ];
 
 const notifiedBanks = [
@@ -152,7 +154,7 @@ const faqs = [
   },
   {
     q: "Is Binance licensed in Spain?",
-    a: "As of the register checks behind this guide in November 2026, Binance does not appear in ESMA's interim register or on the CNMV's list of crypto-asset service providers, so it holds no MiCA authorisation covering Spain. Registers change, so check the live CNMV list and the ESMA register before relying on any platform's status, including this one.",
+    a: "As of the register checks behind this guide in December 2026, Binance does not appear in ESMA's interim register or on the CNMV's list of crypto-asset service providers, so it holds no MiCA authorisation covering Spain. Registers change, so check the live CNMV list and the ESMA register before relying on any platform's status, including this one.",
   },
 ];
 
@@ -243,7 +245,7 @@ export default function SpainCryptoLicensePage() {
           <div className="mx-auto max-w-5xl px-4 py-14">
             <p className="mb-3 text-sm font-medium text-amber-300">
               Spain licensing guide · Updated{" "}
-              <time dateTime={UPDATED}>November 26, 2026</time>
+              <time dateTime={UPDATED}>December 7, 2026</time>
             </p>
 
             <h1 className="max-w-4xl text-4xl font-black tracking-tight md:text-6xl">
@@ -284,8 +286,8 @@ export default function SpainCryptoLicensePage() {
               <p className="mt-1 text-sm leading-6 text-slate-200">
                 This page is educational and is not legal advice.
                 Regulatory registers change often; the firm lists here come
-                from ESMA&apos;s interim MiCA register, file updated 18
-                November 2026, cross-checked against the CNMV&apos;s list
+                from ESMA&apos;s interim MiCA register, file updated 3
+                December 2026, cross-checked against the CNMV&apos;s list
                 on 26 November 2026. Confirm your obligations with the
                 regulators and qualified counsel before launching.
               </p>
@@ -514,8 +516,8 @@ export default function SpainCryptoLicensePage() {
             </h2>
 
             <p className="mt-3 max-w-3xl leading-7 text-slate-700">
-              ESMA&apos;s interim MiCA register, file updated 18 November
-              2026, lists 17 entities with Spain as their home state: 10
+              ESMA&apos;s interim MiCA register, file updated 3 December
+              2026, lists 19 entities with Spain as their home state: 12
               CASP authorisations granted by the CNMV and 7 notifications
               by Spanish banks. Around 200 further firms, most of them
               authorised elsewhere in the EU, appear on the CNMV&apos;s
@@ -669,6 +671,13 @@ export default function SpainCryptoLicensePage() {
                 className="rounded-lg border border-slate-300 px-5 py-3 text-sm font-bold text-slate-700 hover:bg-white"
               >
                 Canada licensing guide
+              </Link>
+
+              <Link
+                href="/regions/europe/crypto-license"
+                className="rounded-lg border border-slate-300 px-5 py-3 text-sm font-bold text-slate-700 hover:bg-white"
+              >
+                Europe licensing comparison
               </Link>
 
               <Link

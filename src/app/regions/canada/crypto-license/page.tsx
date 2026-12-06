@@ -677,6 +677,13 @@ export default function CanadaCryptoLicensePage() {
               </Link>
 
               <Link
+                href="/regions/europe/crypto-license"
+                className="rounded-lg border border-slate-300 px-5 py-3 text-sm font-bold text-slate-700 hover:bg-white"
+              >
+                Europe licensing comparison
+              </Link>
+
+              <Link
                 href="/methodology"
                 className="rounded-lg border border-slate-300 px-5 py-3 text-sm font-bold text-slate-700 hover:bg-white"
               >

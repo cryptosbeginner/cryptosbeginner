@@ -9,8 +9,8 @@ import PreferredSourceBadge from "@/components/PreferredSourceBadge";
 const SITE_URL = "https://www.cryptosbeginner.com";
 const PAGE_URL = `${SITE_URL}/exchanges/mexc-review`;
 
-const UPDATED = "7 November 2026";
-const UPDATED_ISO = "2026-11-07";
+const UPDATED = "12 November 2026";
+const UPDATED_ISO = "2026-11-12";
 const ORIGINALLY_PUBLISHED = "29 April 2024";
 const ORIGINALLY_PUBLISHED_ISO = "2024-04-29";
 
@@ -406,15 +406,19 @@ export default function MexcReviewPage() {
             </P>
             <P>
               What the order does not do matters too. It is not a global
-              shutdown and it does not freeze customer deposits. It takes
-              effect 30 days after publication in the Federal Register,
-              which had not happened yet when the order was announced.
-              MEXC does not onboard US users under its own terms, so the
-              direct bite is on US banking rails, but banking and partner
-              fallout rarely stops at one border, and an exchange cut off
-              from the dollar system carries a different risk profile than
-              it did a week ago. MEXC had not issued a public response in
-              the first reports. Our full breakdown, with sources, is in{" "}
+              shutdown and it does not freeze customer deposits. It was
+              published in the Federal Register on 10 November 2026 and
+              takes effect on 9 January 2027. MEXC does not onboard US
+              users under its own terms, so the direct bite is on US
+              banking rails, but the fallout is already moving faster
+              than the legal deadline: on 10 November, Binance announced
+              it will decline transfers to MEXC and hold deposits arriving
+              from it for compliance review. MEXC responded on 7 November,
+              saying it is reviewing the order with its legal and
+              compliance teams, that operations are normal, and that an
+              independent review of its AML controls has begun; its CEO
+              added on 9 November that FinCEN confirmed receipt of MEXC's
+              written request. Our full breakdown, with sources, is in{" "}
               <Link
                 href="/exchanges/mexc-fincen-order"
                 className="font-bold text-indigo-700 underline"

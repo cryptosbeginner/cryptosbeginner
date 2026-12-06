@@ -877,6 +877,17 @@ export const CARD_NEWS: CardNewsEntry[] = [
   },
   {
     date: "2026-11-12",
+    type: "market",
+    cardName: "MEXC Card",
+    cardSlug: "mexc-card",
+    title: "MEXC order now takes effect 9 January 2027; Binance already blocking MEXC transfers",
+    details:
+      "FinCEN's order against MEXC Global was published in the Federal Register on 10 November 2026 (91 FR 72420) and takes effect on 9 January 2027, after FinCEN extended the original 10 December 2026 date by 30 days on 4 December 2026, barring US financial institutions from any transmittal of funds to or from MEXC. Binance moved about two months early: its 10 November notice says it will decline withdrawals to MEXC and temporarily withhold deposits from MEXC for compliance review, across thirteen listed MEXC names. MEXC responded on 7 November that it is reviewing the order with its legal and compliance teams, is operating normally, and has started an independent AML review; its CEO posted on 9 November that FinCEN confirmed receipt of MEXC's written request. Our MEXC Card listing carries the warning, and our news article has the full timeline.",
+    sourceUrl: "https://www.federalregister.gov/documents/2026/11/10/2026-22962/imposition-of-special-measure-prohibiting-the-transmittal-of-funds-involving-mexc-global",
+    sourceLabel: "Federal Register, document 2026-22962; Binance announcement via Unchained, 10 November 2026",
+  },
+  {
+    date: "2026-11-12",
     type: "launch",
     cardName: "Karta Personal",
     cardSlug: "karta-card",

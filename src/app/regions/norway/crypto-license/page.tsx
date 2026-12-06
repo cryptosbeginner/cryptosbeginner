@@ -394,6 +394,13 @@ export default function NorwayCryptoLicensePage() {
             >
               Spain licensing guide
             </Link>
+
+            <Link
+              href="/regions/europe/crypto-license"
+              className="rounded-lg border border-slate-300 px-5 py-3 text-sm font-bold text-slate-700 hover:bg-slate-50"
+            >
+              Europe licensing comparison
+            </Link>
           </div>
         </section>
 
